@@ -488,3 +488,4 @@ If Claude Code PM helps your team ship better software:
 ## Star History
 
 ![Star History Chart](https://api.star-history.com/svg?repos=automazeio/ccpm)
+# ccpm-memory-mgn
